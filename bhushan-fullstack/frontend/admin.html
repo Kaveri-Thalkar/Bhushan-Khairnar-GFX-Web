@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Orders</title>
+<body style="font-family:sans-serif;padding:16px"><h1>Orders</h1>
+<input id="k" type="password" placeholder="Admin key"> <button id="b">Show orders</button><pre id="o" style="white-space:pre-wrap"></pre>
+<script>b.onclick=async()=>{const r=await fetch('/api/orders',{headers:{'x-admin-key':k.value}});o.textContent=JSON.stringify(await r.json(),null,2)}</script>
